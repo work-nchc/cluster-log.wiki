@@ -10,19 +10,7 @@
 
 下載"臺南孔子廟"。
 
-安裝Python 3.6.5。
-
-安裝numpy 1.14.2。
-
-安裝intel-openmp 2018.0.0。
-
-安裝mkl 2018.0.0。
-
-安裝scipy 1.0.1。
-
-安裝scikit-learn 0.19.1。
-
-安裝pip 10.0.1。
+安裝Python 3.6.5、numpy 1.14.2、intel-openmp 2018.0.0、mkl 2018.0.0、scipy 1.0.1、scikit-learn 0.19.1、pip 10.0.1。
 
 **以CloudCompare開啟臺南孔子廟DA08TNKZ-E57.e57時記憶體不足。58%, Scans: 339, 251721757696, 143310617213**
 

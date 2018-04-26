@@ -3,3 +3,5 @@
 安裝FileZilla。
 
 下載"2016金門文臺寶塔_e57"。
+
+下載CloudCompare。

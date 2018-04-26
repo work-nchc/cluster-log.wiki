@@ -23,3 +23,5 @@
 安裝scikit-learn 0.19.1。
 
 安裝pip 10.0.1。
+
+**以CloudCompare開啟臺南孔子廟DA08TNKZ-E57.e57時記憶體不足。58%, Scans: 339, 251721757696**

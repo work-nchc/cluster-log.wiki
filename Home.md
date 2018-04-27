@@ -4,7 +4,7 @@
 
 下載"2016金門文臺寶塔_e57"。
 
-下載CloudCompare。
+下載CloudCompare、ccViewer。
 
 下載"CSc_e57"。
 

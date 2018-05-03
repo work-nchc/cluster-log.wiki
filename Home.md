@@ -25,3 +25,7 @@
 下載"L_MdoorC-e57_50M.e57"。
 
 由"Lukang_LungShan4C30m44.e57"產生數個檔案。
+
+05/03：
+
+下載PotreeConverter 1.6、Potree Desktop 1.6。

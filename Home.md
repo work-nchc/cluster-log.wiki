@@ -29,3 +29,5 @@
 05/03：
 
 下載PotreeConverter 1.6、Potree Desktop 1.6。
+
+生成"LKLS.las"。

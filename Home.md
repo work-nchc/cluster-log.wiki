@@ -30,4 +30,4 @@
 
 下載PotreeConverter 1.6、Potree Desktop 1.6。
 
-生成"LKLS.las"。以此轉換為potree格式，耗時。
+生成"LKLS.las"。以此轉換為potree格式，共211489199點，耗時8649.76秒。

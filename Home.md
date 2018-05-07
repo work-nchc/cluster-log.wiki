@@ -43,3 +43,5 @@
 安裝FileZilla。
 
 下載"LKLS.e57"。
+
+以PhotoScan開啟"LKLS.e57"，耗時。

@@ -41,3 +41,5 @@
 建立資料夾"_TEMP_1803031nchc"。
 
 安裝FileZilla。
+
+下載"LKLS.e57"。

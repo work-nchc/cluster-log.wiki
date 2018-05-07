@@ -1,3 +1,5 @@
+@t00lai96
+
 04/26：
 
 安裝FileZilla。
@@ -31,3 +33,7 @@
 下載PotreeConverter 1.6、Potree Desktop 1.6。
 
 生成"LKLS.las"。以此轉換為potree格式，共211489199點，耗時8649.76秒。
+
+@pcloud01
+
+05/07：建立資料夾"測試用暫存資料夾_nchc"

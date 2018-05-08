@@ -64,4 +64,4 @@ PhotoScan、Design X測試使用正常。
 
 @t00lai96
 
-以Design X開啟DA08TNKZ-E57.e57。
+**以Design X開啟DA08TNKZ-E57.e57時磁碟C空間不足。**

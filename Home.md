@@ -53,3 +53,5 @@
 以Design X開啟"LKLS.e57"，耗時394.04秒。
 
 下載CloudCompare。
+
+以CloudCompare開啟"LKLS.e57"，耗時80秒。

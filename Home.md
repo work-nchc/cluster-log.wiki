@@ -45,3 +45,7 @@
 下載"LKLS.e57"。
 
 以PhotoScan開啟"LKLS.e57"，耗時20253.6秒。
+
+05/08：
+
+以Pointools開啟"LKLS.e57"，耗時170秒。

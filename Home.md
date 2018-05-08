@@ -55,3 +55,5 @@
 下載CloudCompare。
 
 以CloudCompare開啟"LKLS.e57"，耗時80秒。
+
+PhotoScan、Design X測試使用正常。

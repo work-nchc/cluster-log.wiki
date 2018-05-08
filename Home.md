@@ -61,3 +61,7 @@ PhotoScan、Design X測試使用正常。
 下載Potree Desktop 1.6。
 
 下載資料夾"LKLS"(potree)。
+
+@t00lai96
+
+以Design X開啟DA08TNKZ-E57.e57。

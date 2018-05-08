@@ -49,3 +49,5 @@
 05/08：
 
 以Pointools開啟"LKLS.e57"，耗時170秒。
+
+以Design X開啟"LKLS.e57"，耗時394.04秒。

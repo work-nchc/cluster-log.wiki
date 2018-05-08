@@ -38,6 +38,8 @@
 
 05/07：
 
+Pointools匯入路徑不可含有中文。
+
 建立資料夾"_TEMP_1803031nchc"。
 
 安裝FileZilla。

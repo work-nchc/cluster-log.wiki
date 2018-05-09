@@ -95,3 +95,5 @@ Pointools測試使用正常。
 轉換"WA03WT2016c-e57.e57"、"兌悅門_e57.e57"、"L_MdoorC-e57_50M.e57"、"TNWS2015.e57"為Pointools格式。
 
 下載"DA08CQL_e57.e57", "Wuntai_E57.e57", "TCS_e57.e57", "LGLS_E57.e57", "LGLS_E57.e57", "TBBG_e57.e57", "DueiYueDoor_E57.e57"。
+
+轉換"DueiYueDoor_E57.e57"、"Wuntai_E57.e57"為Pointools格式。

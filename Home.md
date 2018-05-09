@@ -71,3 +71,9 @@ PhotoScan、Design X測試使用正常。
 PhotoScan加速選項找不到GPU裝置。(經確認為正常現象。)
 
 修改Design X快取資料夾於磁碟N。
+
+以Design X開啟DA08TNKZ-E57.e57失敗。
+
+@pcloud01
+
+05/09：

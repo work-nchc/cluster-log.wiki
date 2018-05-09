@@ -87,3 +87,5 @@ PhotoScan加速選項找不到GPU裝置。(經確認為正常現象。)
 下載"CSCT.pts"、"tnkz.pts"、"BG.las"、"20160318.pts"，生成"CSCT.las"、"tnkz.las"，以及potree格式。
 
 以CloudCompare、Design X、Pointools開啟20160318.pts失敗。
+
+下載Notepad++ 7.5.6。

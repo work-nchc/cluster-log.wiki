@@ -76,4 +76,6 @@ PhotoScan加速選項找不到GPU裝置。(經確認為正常現象。)
 
 @pcloud01
 
+以Pointools開啟DA08TNKZ-E57.e57失敗。
+
 05/09：

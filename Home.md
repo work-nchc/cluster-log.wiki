@@ -83,3 +83,5 @@ PhotoScan加速選項找不到GPU裝置。(經確認為正常現象。)
 05/09：
 
 下載於pcloud01產生之數個檔案。
+
+下載"CSCT.pts"、"tnkz.pts"、"BG.las"、"20160318.pts"。

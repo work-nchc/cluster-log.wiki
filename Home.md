@@ -91,3 +91,5 @@ PhotoScan加速選項找不到GPU裝置。(經確認為正常現象。)
 下載Notepad++ 7.5.6。
 
 Pointools測試使用正常。
+
+轉換"WA03WT2016c-e57.e57"為Pointools格式。

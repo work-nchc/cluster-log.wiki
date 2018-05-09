@@ -92,4 +92,4 @@ PhotoScan加速選項找不到GPU裝置。(經確認為正常現象。)
 
 Pointools測試使用正常。
 
-轉換"WA03WT2016c-e57.e57"、"兌悅門_e57.e57"、"L_MdoorC-e57_50M.e57"為Pointools格式。
+轉換"WA03WT2016c-e57.e57"、"兌悅門_e57.e57"、"L_MdoorC-e57_50M.e57"、"TNWS2015.e57"為Pointools格式。

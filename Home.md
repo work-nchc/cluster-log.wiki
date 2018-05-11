@@ -103,3 +103,7 @@ Pointools測試使用正常。
 以Design X開啟LGLS2_E57.e57失敗。
 
 生成"WTBT.las"、"DueiYueDoor.las"、"tndy.las"，將"WTBT.las"轉換為potree格式。
+
+05/11：
+
+部署PCL工具。

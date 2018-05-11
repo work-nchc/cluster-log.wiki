@@ -107,3 +107,5 @@ Pointools測試使用正常。
 05/11：
 
 部署PCL工具。
+
+將"DueiYueDoor.las"、"tndy.las"轉換為potree格式。

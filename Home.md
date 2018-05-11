@@ -32,7 +32,7 @@
 
 下載PotreeConverter 1.6、Potree Desktop 1.6。
 
-生成"LKLS.las"。以此轉換為potree格式，共211489199點，耗時8649.76秒。
+生成"LKLS.las"，以此轉換為potree格式，共211489199點，耗時8649.76秒。
 
 @pcloud01
 
@@ -109,3 +109,7 @@ Pointools測試使用正常。
 部署PCL工具。
 
 將"DueiYueDoor.las"、"tndy.las"轉換為potree格式。
+
+@pcloud01
+
+生成"Wuntai0.las"、"Wuntai1.las"、"L_MdoorC0.las"、"L_MdoorC1.las"、"TNWS0.las"、"TNWS1.las"，以此等轉換為potree格式。

@@ -100,4 +100,6 @@ Pointools測試使用正常。
 
 05/10：
 
-以Design X開啟LGLS2_E57.e57。
+以Design X開啟LGLS2_E57.e57失敗。
+
+生成"WTBT.las"、"DueiYueDoor.las"、"tndy.las"。

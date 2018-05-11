@@ -112,4 +112,4 @@ Pointools測試使用正常。
 
 @pcloud01
 
-生成"Wuntai0.las"、"Wuntai1.las"、"L_MdoorC0.las"、"L_MdoorC1.las"、"TNWS0.las"、"TNWS1.las"，以此等轉換為potree格式。
+生成"Wuntai0.las", "Wuntai1.las", "L_MdoorC0.las", "L_MdoorC1.las", "TNWS0.las", "TNWS1.las"，以此等轉換為potree格式。

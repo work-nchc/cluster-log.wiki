@@ -114,6 +114,8 @@ Pointools測試使用正常。
 
 生成"Wuntai.las"、"L_MdoorC.las"、"TNWS.las"，以此等轉換為potree格式。
 
+@t00lai96
+
 05/16：
 
 生成LKLS.pcd進行voxel_grid擴展測試。

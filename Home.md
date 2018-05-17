@@ -118,4 +118,4 @@ Pointools測試使用正常。
 
 05/16：
 
-生成LKLS.pcd進行voxel_grid擴展測試。leaf 0.01m, 211489199 points
+生成LKLS.pcd進行voxel_grid擴展測試。leaf 0.01m, 52172768 points, 1/4

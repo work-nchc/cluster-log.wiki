@@ -119,3 +119,7 @@ Pointools測試使用正常。
 05/16：
 
 生成LKLS.pcd進行voxel_grid擴展測試。leaf 0.01m, 52172768 points, 1/4
+
+05/25：
+
+下載"CKS_MemorialHall"、"XiMen"。

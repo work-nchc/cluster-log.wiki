@@ -123,3 +123,9 @@ Pointools測試使用正常。
 05/25：
 
 下載"CKS_MemorialHall"、"XiMen"。
+
+06/08：
+
+下載"PHTH.e57"。
+
+下載"0808_TNDY.e57"、"0810_DTHG.e57"、"2015SunYatSen.e57"、"d.e57"、"dthg-color-e57.e57"、"JMZZ-color-e57.e57"、"penghu.e57"、"phth-colore57.e57"、"TNDY-black.e57"、"TNDYoutside_color.e57"，並生成las與potree格式。

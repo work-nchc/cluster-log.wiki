@@ -131,3 +131,5 @@ Pointools測試使用正常。
 下載"0808_TNDY.e57"、"0810_DTHG.e57"、"2015SunYatSen.e57"、"d.e57"、"dthg-color-e57.e57"、"JMZZ-color-e57.e57"、"penghu.e57"、"phth-colore57.e57"、"TNDY-black.e57"、"TNDYoutside_color.e57"，並生成las與potree格式。
 
 d.e57，1002349418 points，56442.4 sec (15 hr)。
+
+TNDY-black.e57，1099844373 points，29721.5 sec (8 hr)。

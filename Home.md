@@ -137,3 +137,5 @@ TNDY-black.e57，1099844373 points，29721.5 sec (8 hr)。
 06/13：
 
 下載"0807_FCHM.e57"、"FCHMcolor.e57"、"FCHM.e57"，並生成las與potree格式。
+
+下載LAStools。

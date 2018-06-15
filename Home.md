@@ -139,3 +139,9 @@ TNDY-black.e57，1099844373 points，29721.5 sec (8 hr)。
 下載"0807_FCHM.e57"、"FCHMcolor.e57"、"FCHM.e57"，並生成las與potree格式。
 
 下載LAStools。
+
+06/15：
+
+下載TNWM。
+
+樹冠降雪修正，2520096 points，9s+8s+17s。

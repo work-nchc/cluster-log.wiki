@@ -152,4 +152,4 @@ TNDY-black.e57，1099844373 points，29721.5 sec (8 hr)。
 
 06/25：
 
-下載"TPBM_TX5ZFe57.e57"，並生成las與potree格式。
+下載"TPBM_TX5ZFe57.e57"，並生成las與potree格式。1299548057 points，34901.6s。

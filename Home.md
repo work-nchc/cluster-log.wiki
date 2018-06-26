@@ -154,6 +154,6 @@ TNDY-black.e57，1099844373 points，29721.5 sec (8 hr)。
 
 下載"TPBM_TX5ZFe57.e57"，並生成las與potree格式。1299548057 points，34901.6s。
 
-05/16：
+06/26：
 
 LKLS.pcd voxel_grid擴展測試。leaf 0.02m, 16585650 points, 1/3 from 0.01m

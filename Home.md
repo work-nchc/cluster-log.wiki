@@ -157,3 +157,7 @@ TNDY-black.e57，1099844373 points，29721.5 sec (8 hr)。
 06/26：
 
 LKLS.pcd voxel_grid擴展測試。leaf 0.02m, 16585650 points, 1/3 from 0.01m
+
+07/04：
+
+下載TNKZ_pod、DA08CQL_POD、csct_pod、BGCTG_pod、BGCTG_POD-2、DA08SDWM_POD。

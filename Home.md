@@ -160,4 +160,4 @@ LKLS.pcd voxel_grid擴展測試。leaf 0.02m, 16585650 points, 1/3 from 0.01m
 
 07/04：
 
-下載TNKZ_pod、DA08CQL_POD、csct_pod、BGCTG_pod、BGCTG_POD-2、DA08SDWM_POD。
+下載TNKZ_pod、DA08CQL_POD、csct_pod、BGCTG_pod、BGCTG_POD-2、DA08SDWM_POD、WDL.pod。
